@@ -24,18 +24,12 @@
             </intent-filter>
         </activity>
         <activity
-            android:name=".ui.auth.RegisterActivity"
-            android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
-        <activity
-            android:name=".HousesActivity"
+            android:name=".ui.house.HousesActivity"
             android:exported="false" />
         <activity
-            android:name=".DevicesActivity"
+            android:name=".ui.device.DevicesActivity"
             android:exported="false" />
-        <activity
-            android:name=".HouseUsersActivity"
-            android:exported="false" />
+
     </application>
 
 </manifest>

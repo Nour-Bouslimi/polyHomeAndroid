@@ -12,6 +12,7 @@ import com.nour.polyhomeproject.R
 import com.nour.polyhomeproject.data.Api
 import com.nour.polyhomeproject.data.model.House
 import com.nour.polyhomeproject.data.storage.TokenStorage
+import com.nour.polyhomeproject.ui.device.DevicesActivity
 
 class HousesActivity : AppCompatActivity() {
     private lateinit var housesList: ListView

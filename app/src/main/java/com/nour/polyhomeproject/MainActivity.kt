@@ -12,6 +12,7 @@ import com.nour.polyhomeproject.data.model.AuthRequest
 import com.nour.polyhomeproject.data.model.AuthResponse
 import com.nour.polyhomeproject.data.storage.TokenStorage
 import com.nour.polyhomeproject.ui.auth.RegisterActivity
+import com.nour.polyhomeproject.ui.house.HousesActivity
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -56,7 +57,7 @@ class MainActivity : AppCompatActivity() {
                             }
                             responseCode == 400 -> Toast.makeText(this, "Les données fournies sont incorrectes.", Toast.LENGTH_LONG).show()
                             responseCode == 404 -> Toast.makeText(this, "Aucun compte ne correspond à ces identifiants.", Toast.LENGTH_LONG).show()
-                            else -> Toast.makeText(this, "Le serveur n’a pas pu traiter la demande.", Toast.LENGTH_LONG).show()
+                            else -> Toast.makeText(this, "Erreur serveur (code $responseCode)", Toast.LENGTH_LONG).show()
                         }
                     }
                 },

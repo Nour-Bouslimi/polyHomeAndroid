@@ -16,10 +16,6 @@ class DeviceAdapter(context: Context) :
     var onCommandClick: ((Device) -> Unit)? = null
     private var commandsEnabled = true
 
-    fun setCommandsEnabled(enabled: Boolean) {
-        commandsEnabled = enabled
-        notifyDataSetChanged()
-    }
 
     fun setDevices(devices: List<Device>) {
         clear()

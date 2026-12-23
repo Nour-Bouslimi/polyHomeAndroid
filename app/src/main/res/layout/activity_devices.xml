@@ -28,29 +28,10 @@
         android:text="Liste des devices"
         android:textAppearance="?attr/textAppearanceBodyLarge" />
 
-    <Button
-        android:id="@+id/users_button"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Utilisateurs" />
-
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal">
-
-        <Spinner
-            android:id="@+id/action_spinner"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1" />
-
-        <Button
-            android:id="@+id/apply_button"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Appliquer" />
-    </LinearLayout>
+        android:orientation="horizontal"/>
 
     <ListView
         android:id="@+id/devices_list"
